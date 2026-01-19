@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DO NOT PRESS THE BUTTON</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Background Particles -->
+        <div id="particles-container"></div>
+        
+        <!-- Floating Emojis Container -->
+        <div id="emoji-container"></div>
+        
+        <!-- Screen Flash -->
+        <div id="screen-flash"></div>
+        
+        <!-- Glitch Overlay -->
+        <div id="glitch-overlay"></div>
+        
+        <!-- Combo Counter -->
+        <div id="combo-display">
+            <span id="combo-text"></span>
+            <span id="combo-multiplier"></span>
+        </div>
+        
+        <!-- Header Stats -->
+        <div id="header">
+            <div class="stat">
+                <span class="stat-label">PATIENCE</span>
+                <div class="bar-container">
+                    <div id="patience-bar" class="bar"></div>
+                    <div class="bar-shine"></div>
+                </div>
+                <span id="patience-value">100</span>
+            </div>
+            <div id="round-display">ROUND <span id="round-num">1</span></div>
+            <div class="stat">
+                <span class="stat-label">AI RAGE</span>
+                <div class="bar-container">
+                    <div id="rage-bar" class="bar rage"></div>
+                    <div class="bar-shine"></div>
+                </div>
+                <span id="rage-value">0</span>
+            </div>
+        </div>
+
+        <!-- AI Face -->
+        <div id="ai-container">
+            <div id="ai-face">
+                <div class="ai-eyebrow left"></div>
+                <div class="ai-eyebrow right"></div>
+                <div class="ai-eye left">
+                    <div class="ai-pupil"></div>
+                </div>
+                <div class="ai-eye right">
+                    <div class="ai-pupil"></div>
+                </div>
+                <div id="ai-mouth"></div>
+                <div class="ai-blush left"></div>
+                <div class="ai-blush right"></div>
+            </div>
+            <div id="ai-name">A.I. NORMAN</div>
+        </div>
+
+        <!-- AI Speech Bubble -->
+        <div id="speech-bubble">
+            <p id="ai-text">Welcome, human. This will be... interesting.</p>
+            <div class="speech-tail"></div>
+        </div>
+
+        <!-- Timer -->
+        <div id="timer-container">
+            <div id="timer-bar"></div>
+            <div id="timer-danger-pulse"></div>
+            <span id="timer-text">3.00</span>
+        </div>
+
+        <!-- THE BUTTON -->
+        <div id="button-container">
+            <div id="button-shadow"></div>
+            <div id="button-ring"></div>
+            <button id="the-button">
+                <span id="button-text">PRESS ME</span>
+                <div class="button-shine"></div>
+            </button>
+            <div id="button-glow"></div>
+            <div id="button-ripple"></div>
+        </div>
+
+        <!-- Feedback Text -->
+        <div id="feedback"></div>
+
+        <!-- Score Popup -->
+        <div id="score-popup"></div>
+
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <div class="start-particles"></div>
+            <h1>DO NOT PRESS<br>THE BUTTON</h1>
+            <p class="subtitle">A game about pressing buttons at the worst possible time</p>
+            <div id="start-ai-face">
+                <div class="ai-eye left"></div>
+                <div class="ai-eye right"></div>
+                <div class="ai-mouth-start"></div>
+            </div>
+            <p class="instruction">One input. Infinite regret.</p>
+            <button id="start-button">
+                <span>START GAME</span>
+                <div class="button-shine"></div>
+            </button>
+            <p class="controls">🖱️ Click / ⌨️ Spacebar / 📱 Tap</p>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen">
+            <div class="destruction-particles"></div>
+            <h1 id="game-over-title">YOU RUINED EVERYTHING</h1>
+            <div id="game-over-ai">
+                <div class="ai-eye left angry"></div>
+                <div class="ai-eye right angry"></div>
+                <div class="ai-mouth-angry"></div>
+            </div>
+            <p id="game-over-text">The AI has had enough of your incompetence.</p>
+            <div id="final-stats">
+                <p>Rounds Survived: <span id="final-rounds">0</span></p>
+                <p>Times Pressed: <span id="final-presses">0</span></p>
+                <p>AI Insults: <span id="final-insults">0</span></p>
+            </div>
+            <button id="retry-button">TRY AGAIN (You Won't Do Better)</button>
+        </div>
+
+        <!-- Win Screen -->
+        <div id="win-screen">
+            <div id="confetti-container"></div>
+            <h1>YOU... WON?</h1>
+            <div id="win-ai">
+                <div class="ai-eye left confused"></div>
+                <div class="ai-eye right confused"></div>
+                <div class="ai-mouth-confused"></div>
+            </div>
+            <p id="win-text">This wasn't supposed to happen. The button was RIGGED.</p>
+            <div id="win-stats">
+                <p>Rounds Completed: <span id="win-rounds">10</span></p>
+                <p>Patience Remaining: <span id="win-patience">0</span></p>
+            </div>
+            <button id="play-again-button">Play Again (I Dare You)</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
